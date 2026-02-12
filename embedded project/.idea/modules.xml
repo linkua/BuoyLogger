@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/RTK.iml" filepath="$PROJECT_DIR$/.idea/RTK.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/embedded project.iml" filepath="$PROJECT_DIR$/.idea/embedded project.iml" />
     </modules>
   </component>
 </project>
